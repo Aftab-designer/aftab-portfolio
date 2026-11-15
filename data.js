@@ -3,7 +3,7 @@ const DATA = {
   name: "Aftab",
   fullName: "Muhammad Aftab",
   domain: "aftab.me",
-  cv: "cv/Head%20of%20Design.pdf",
+  cv: "Muhammad-Aftab-CV.pdf",
   linkedin: "https://www.linkedin.com/in/maftabuiux",
   contact: { email: "info.aftabdesigner@gmail.com", phone: "+966581265357", whatsapp: "+966581265357" },
   photo: "images/aftab.jpg",
@@ -12,7 +12,7 @@ const DATA = {
   intro: "For 8+ years, I've designed the moments where people shop, pay and trade, from eCommerce checkouts in Riyadh to crypto exchanges in Dubai. I turn complex journeys into simple, high-converting experiences, backed by scalable design systems and AI-powered workflows.",
 
   experience: [
-    { company:"Jazi", tag:"Large-scale eCommerce in Saudi Arabia", date:"Feb 2025 – Present", role:"Lead Product Designer / Head of Design",
+    { company:"Jazi", tag:"Fashion eCommerce, 1M users, Saudi Arabia", date:"Feb 2025 – Present", role:"Lead Product Designer / Head of Design",
       text:"Own end-to-end product design for Jazi's eCommerce mobile app, from discovery to launch. Set the UX strategy and lead the design system, redesigned product discovery, cart, checkout and vendor journeys for conversion, and introduced AI-powered workflows for research, ideation and prototyping." },
     { company:"TinyTrader", tag:"Trading app, Kuala Lumpur", date:"Aug 2024 – Feb 2025", role:"Lead Product Designer",
       text:"Led product design for the TinyTrader mobile and web app, from UX strategy and user flows to high-fidelity UI and interactive prototypes. Established consistent UI patterns and reusable components, and worked closely with developers for a smooth handoff." },
@@ -44,8 +44,8 @@ const DATA = {
       heroVideo:"images/jazi/jazi-app.mp4",
       heroPoster:"images/jazi/jazi-app-poster.jpg",
       thumb:"images/jazi/Cover.jpg",
-      summary:"Jazi is a large-scale fashion eCommerce app in Saudi Arabia. As Lead Product Designer and Head of Design, I own the product end to end: the customer app on iOS and Android, the admin dashboard, the design system and every flow from discovery to delivery and returns.",
-      stats:[ {value:"12+", label:"end-to-end flows designed and versioned in Figma"}, {value:"2", label:"languages, English and Arabic, in one experience"}, {value:"18", label:"colour variables powering one design system"} ],
+      summary:"Jazi is a fashion eCommerce app in Saudi Arabia that grew to 1 million users. As Lead Product Designer and Head of Design, I own the product end to end: the customer app on iOS and Android, the admin dashboard, the design system and every flow from discovery to delivery and returns.",
+      stats:[ {value:"1M", label:"users reached by the Jazi app"}, {value:"12+", label:"end-to-end flows designed and versioned in Figma"}, {value:"2", label:"languages, English and Arabic, in one experience"} ],
       meta:[ ["Role","Lead Product Designer / Head of Design"], ["Scope","UX strategy, end-to-end product design, design system, admin dashboard"],
              ["Platform","iOS and Android app, admin dashboard"], ["Team","Product, engineering and business teams in Riyadh"] ],
       sections:[
