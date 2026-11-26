@@ -91,7 +91,7 @@ const DATA = {
         { heading:"Every flow, in one place", text:["Each part of the app lives on its own Figma page and is versioned as it evolves: product listing, product page, cart, checkout, orders and returns, multiple shipments and profile. The whole team works in the same file, so reviews, feedback and handoff happen where the design lives."],
           images:[ {src:"images/jazi/flows-pdp.webp", caption:"Product page flow with filters and edge cases"}, {src:"images/jazi/flows-checkout.webp", caption:"Checkout flow, version by version"}, {src:"images/jazi/teamwork.webp", caption:"The team working together on orders, returns and multiple shipments"} ] }
       ]},
-    { slug:"crx", dark:true, eyebrow:"CRX · Trading automation · Web, iOS and Android", date:"",
+    { slug:"crx", dark:true, badge:"Coming soon", eyebrow:"CRX · Trading automation · Web, iOS and Android", date:"",
       title:"CRX: market automation software I designed and built end to end",
       color:"linear-gradient(135deg,#1b2433,#07090d)", mark:"CRX",
       cover:"crx-cover.webp",
