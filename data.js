@@ -91,6 +91,21 @@ const DATA = {
         { heading:"Every flow, in one place", text:["Each part of the app lives on its own Figma page and is versioned as it evolves: product listing, product page, cart, checkout, orders and returns, multiple shipments and profile. The whole team works in the same file, so reviews, feedback and handoff happen where the design lives."],
           images:[ {src:"images/jazi/flows-pdp.webp", caption:"Product page flow with filters and edge cases"}, {src:"images/jazi/flows-checkout.webp", caption:"Checkout flow, version by version"}, {src:"images/jazi/teamwork.webp", caption:"The team working together on orders, returns and multiple shipments"} ] }
       ]},
+    { slug:"crx", dark:true, eyebrow:"CRX · Trading automation · Web, iOS and Android", date:"",
+      title:"CRX: market automation software I designed and built end to end",
+      color:"linear-gradient(135deg,#1b2433,#07090d)", mark:"CRX",
+      cover:"crx-cover.webp",
+      thumb:"crx-cover.webp",
+      live:"https://crx.live/", liveLabel:"Visit crx.live",
+      summary:"CRX (Capital Return X) is subscription software that reads live crypto and FX markets, scores setups and can manage trades inside each user's own risk limits. I designed and built the whole product myself: the landing page, web dashboard, iPhone and Android apps, admin dashboard and the backend.",
+      stats:[ {value:"30s", label:"market scan interval across crypto, FX, gold and silver"}, {value:"3", label:"crypto exchanges connected: OKX, Binance and Bybit"}, {value:"1", label:"person behind design, frontend and backend"} ],
+      meta:[ ["Role","End-to-end Product Designer & Builder"], ["Scope","Product strategy, UX, UI, landing page, web dashboard, mobile apps, admin dashboard, frontend and backend"], ["Platform","Web, iOS and Android"], ["Status","Live at crx.live"] ],
+      sections:[
+        { heading:"Overview", text:["CRX helps traders automate their own accounts without giving up control. Users connect their exchange or MT5 broker account with trade-only keys, set their risk rules, and CRX scans the markets and manages entries and exits for them. Funds always stay in the user's own account: there are no deposits and no CRX wallet for users."] },
+        { heading:"What I built", text:["I took CRX from idea to a live product on my own: the brand and landing page, the web dashboard, the iPhone and Android apps, an admin dashboard with an internal wallet for the CRX team, and the backend that runs the scanning, trade management and alerts."] },
+        { heading:"Designing for trust", text:["Automated trading only works if people trust it. The product is built around clear control: trade-only API keys with withdrawals always off, explicit consent before any live order, risk settings for leverage, stop-loss, take-profit and daily loss limits, a pause button that stops new entries, and a full history of every trade with its score."] },
+        { heading:"Full case study coming soon", text:["I'm preparing the full case study with the dashboard, mobile app and admin screens, the design decisions behind them and how the system works. In the meantime, you can explore the live product at crx.live."] }
+      ]},
     { slug:"freshly", dark:true, eyebrow:"Freshly · Grocery delivery · Live on the App Store", date:"",
       title:"Freshly: grocery shopping made quick and simple, in English and Arabic",
       color:"linear-gradient(135deg,#f4eee6,#e3483f)", mark:"Freshly",
