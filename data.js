@@ -12,6 +12,8 @@ const DATA = {
   intro: "For 8+ years, I've designed the moments where people shop, pay and trade, from eCommerce checkouts in Riyadh to crypto exchanges in Dubai. I turn complex journeys into simple, high-converting experiences, backed by scalable design systems and AI-powered workflows.",
 
   experience: [
+    { company:"CRX", tag:"AI crypto trading platform, crx.live", date:"Jan 2026 – Present", role:"Product Designer & Builder",
+      text:"Designed and built CRX end to end: product design, frontend, backend and launch. Designed and developed the iOS and Android app and the web platform, plus an admin dashboard with an internal admin wallet for plan payments and partner payouts." },
     { company:"Jazi", tag:"Fashion eCommerce, 1M users, Saudi Arabia", date:"Feb 2025 – Present", role:"Lead Product Designer / Head of Design",
       text:"Own end-to-end product design for Jazi's eCommerce mobile app, from discovery to launch. Set the UX strategy and lead the design system, redesigned product discovery, cart, checkout and vendor journeys for conversion, and introduced AI-powered workflows for research, ideation and prototyping." },
     { company:"TinyTrader", tag:"Trading app, Kuala Lumpur", date:"Aug 2024 – Feb 2025", role:"Lead Product Designer",
