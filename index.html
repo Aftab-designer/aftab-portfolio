@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammad Aftab · Head of Design | Lead Product Designer & Builder</title>
-<meta name="description" content="Head of Design | Lead Product Designer & Builder. 8+ years designing and building eCommerce, crypto and fintech products. Case studies, posts and story.">
+<title>Muhammad Aftab · Lead Product Designer & Builder</title>
+<meta name="description" content="Lead Product Designer & Builder. 8+ years designing and building eCommerce, crypto and fintech products. Case studies, posts and story.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aftab">
-<meta property="og:title" content="Muhammad Aftab · Head of Design | Lead Product Designer & Builder">
-<meta property="og:description" content="Head of Design | Lead Product Designer & Builder. 8+ years designing and building eCommerce, crypto and fintech products. Case studies, posts and story.">
+<meta property="og:title" content="Muhammad Aftab · Lead Product Designer & Builder">
+<meta property="og:description" content="Lead Product Designer & Builder. 8+ years designing and building eCommerce, crypto and fintech products. Case studies, posts and story.">
 <meta property="og:url" content="https://aftab-portfolio-two.vercel.app/">
 <meta property="og:image" content="https://aftab-portfolio-two.vercel.app/images/Aftab%20Thumbnaik.png">
 <meta property="og:image:width" content="3600">
 <meta property="og:image:height" content="1881">
 <meta property="og:image:alt" content="Aftab, Lead Product Designer: I design products, then I build them. eCommerce, crypto and fintech, 8+ years.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Muhammad Aftab · Head of Design | Lead Product Designer & Builder">
-<meta name="twitter:description" content="Head of Design | Lead Product Designer & Builder. 8+ years designing and building eCommerce, crypto and fintech products. Case studies, posts and story.">
+<meta name="twitter:title" content="Muhammad Aftab · Lead Product Designer & Builder">
+<meta name="twitter:description" content="Lead Product Designer & Builder. 8+ years designing and building eCommerce, crypto and fintech products. Case studies, posts and story.">
 <meta name="twitter:image" content="https://aftab-portfolio-two.vercel.app/images/Aftab%20Thumbnaik.png">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -325,7 +325,7 @@ function route(){
   $('#app').innerHTML = key==='work' ? pages.work(s) : (pages[key]||pages.home)();
   $('#app').style.animation='none'; void $('#app').offsetWidth; $('#app').style.animation='';
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on', a.getAttribute('href')===`#/${p}`));
-  const t = {home:'Head of Design | Lead Product Designer & Builder',projects:'Work',posts:'Posts',story:'Story',mcp:'MCP server',work:'Case study'}[key]||'Product Designer';
+  const t = {home:'Lead Product Designer & Builder',projects:'Work',posts:'Posts',story:'Story',mcp:'MCP server',work:'Case study'}[key]||'Product Designer';
   document.title = `${DATA.fullName||DATA.name} · ${t}`;
   scrollTo(0,0);
 }

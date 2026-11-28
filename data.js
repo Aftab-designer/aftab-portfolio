@@ -8,7 +8,7 @@ const DATA = {
   contact: { email: "info.aftabdesigner@gmail.com", phone: "+966581265357", whatsapp: "+966581265357" },
   photo: "images/aftab.jpg",
   headline: "I design products, then I build them.",
-  headlineMuted: "Head of Design and Lead Product Designer & Builder, based in Riyadh.",
+  headlineMuted: "Lead Product Designer & Builder, based in Riyadh.",
   intro: "For 8+ years, I've designed the moments where people shop, pay and trade, from eCommerce checkouts in Riyadh to crypto exchanges in Dubai. I turn complex journeys into simple, high-converting experiences, backed by scalable design systems and AI-powered workflows.",
 
   experience: [
@@ -461,7 +461,7 @@ const DATA = {
   storyPage: {
     photo: "images/aftab.jpg",
     headline: "I design products, then I build them.",
-    subtitle: "Head of Design and Lead Product Designer & Builder, based in Riyadh.",
+    subtitle: "Lead Product Designer & Builder, based in Riyadh.",
     sections: [
       { heading: "Where it started",
         text: ["I studied Computer Science at National Textile University, but the part I kept coming back to was never the code on its own. It was the interface: why one screen feels effortless and another makes people give up. Before I had even graduated, I was designing real products used by real customers."] },
