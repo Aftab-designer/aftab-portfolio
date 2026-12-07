@@ -10,6 +10,29 @@ const DATA = {
   headline: "I design products, then I build them.",
   headlineMuted: "Lead Product Designer & Builder, based in Riyadh.",
   intro: "For 8+ years, I've designed the moments where people shop, pay and trade, from eCommerce checkouts in Riyadh to crypto exchanges in Dubai. I turn complex journeys into simple, high-converting experiences, backed by scalable design systems and AI-powered workflows.",
+  home: {
+    heroBold: ["DESIGN", "BUILD"],
+    heroTitle: "FOR COMMERCE, MONEY AND TRUST",
+    heroSub: "I design and build eCommerce apps, fintech platforms and design systems for products used by millions.",
+    heroNote: "I make complex shopping and money journeys simple for users",
+    domains: ["eCommerce", "Quick commerce", "Fintech", "Trading", "Crypto"],
+    open: "I'm open to full-time Senior / Lead Product Designer roles in eCommerce and fintech, in Riyadh or remote. I'm also available for selected freelance projects.",
+    ledAt: ["Jazi", "TinyTrader"], designedAt: ["CoinW"], previously: ["Dinosoftlabs"],
+    reach: "1M+",
+    years: "8",
+    behance: "https://www.behance.net/aftabdesigner",
+    skills: [
+      { title: "Product design", text: "End-to-end product design, from discovery and user flows to high-fidelity UI, prototypes and launch." },
+      { title: "UX strategy", text: "Setting design priorities with product and business teams, and turning data and customer feedback into decisions." },
+      { title: "Customer experience", text: "Designing the whole journey, from first visit to checkout, delivery, returns and support, so customers trust the brand." },
+      { title: "UI & UX", text: "Clean, modern interfaces focused on clarity and conversion, in English and Arabic." },
+      { title: "Design systems", text: "Variables, text styles and components shared by designers and engineers, so teams ship faster." },
+      { title: "Design to code", text: "I build what I design: web dashboards, iOS screens and complete products like CRX." },
+      { title: "AI tools: Claude, Cursor, Figma", text: "Using AI to speed up research, ideation, prototyping and repetitive production work." },
+      { title: "Design leadership", text: "Leading a design team of up to 10 people and working closely with developers and product stakeholders." },
+      { title: "Research & testing", text: "Usability testing, analytics and A/B tests to check that a design actually works for users." }
+    ]
+  },
 
   experience: [
     { company:"CRX", tag:"AI crypto trading platform, crx.live", date:"Jan 2026 – Present", role:"Product Designer & Builder",

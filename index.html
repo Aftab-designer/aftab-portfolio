@@ -152,7 +152,48 @@ footer a{color:var(--faint)}
 .foot-row{display:flex;justify-content:space-between;align-items:center}
 @media(min-width:760px){.contact{flex-wrap:nowrap;margin-left:-90px;margin-right:-90px}}
 .tt{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:4px 10px;cursor:pointer;font-size:12px}
-@media(max-width:520px){h1{font-size:22px}main{padding-top:48px}.xp-top{flex-direction:column;gap:0}.meta{grid-template-columns:1fr 1fr}}
+
+/* ---- Home sections ---- */
+.wide{width:min(1040px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}
+.up{text-transform:uppercase;letter-spacing:.02em}
+.hx{text-align:center;padding:24px 0 8px}
+.hx h1{font-size:clamp(30px,5.4vw,58px);line-height:1.12;font-weight:300;letter-spacing:.01em;margin-top:8px}
+.hx h1 b{font-weight:600}
+.hx h1 .x{font-weight:200;opacity:.7;margin:0 .12em}
+.hx .lead{font-size:clamp(15px,1.6vw,18px);max-width:640px;margin:22px auto 0}
+.hx-note{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:40px;color:var(--muted);font-size:14px;text-align:left}
+.hx-note img{width:44px;height:44px;border-radius:50%;object-fit:cover;filter:grayscale(1)}
+.spec{text-align:center;margin-top:120px}
+.spec .dom{font-size:12px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase}
+.spec .dom i{font-style:normal;margin:0 10px;opacity:.6}
+.spec h2.big{color:var(--fg);font-size:clamp(24px,4vw,44px);line-height:1.22;font-weight:300;text-transform:uppercase;margin:18px auto 0;max-width:980px}
+.spec h2.big b{font-weight:600}
+.ico{display:inline-block;width:.9em;height:.9em;vertical-align:-.08em;margin:0 .12em}
+.spec .open{color:var(--muted);max-width:640px;margin:24px auto 0;font-size:16px}
+.say{margin-top:110px;text-align:center;font-weight:700;letter-spacing:-.035em;line-height:1.18}
+.say .l1{font-size:clamp(24px,4.2vw,46px);color:var(--faint)}
+.say .l2{font-size:clamp(32px,6.4vw,74px);color:var(--fg);margin-top:18px}
+.co-pill{display:inline-block;font-size:.62em;font-weight:600;letter-spacing:-.01em;color:var(--fg);border:3px solid var(--fg);border-radius:999px;padding:.12em .6em .18em;margin:0 .08em;vertical-align:.12em;box-shadow:0 4px 0 var(--fg);background:var(--bg)}
+.hl{display:inline-block;padding:0 .32em .06em;border-radius:.5em;color:#fff;margin:.04em .05em;transform:rotate(-2deg)}
+.hl.b{background:linear-gradient(180deg,#5b72ff,#2b44e8)}
+.hl.p{background:linear-gradient(180deg,#ec6aa1,#d63a7c);transform:rotate(1.5deg)}
+.hl.g{background:linear-gradient(180deg,#c8ec6a,#9fd33c);color:#111}
+.hl.o{background:var(--bg);color:var(--fg);border:3px solid var(--fg);box-shadow:0 4px 0 var(--fg);transform:rotate(1deg)}
+.skills{margin-top:120px}
+.skills h2.t{color:var(--fg);font-size:clamp(26px,3.6vw,38px);font-weight:300;text-transform:uppercase;letter-spacing:.02em;margin-bottom:12px}
+.sk{display:grid;grid-template-columns:1fr;column-gap:56px}
+@media(min-width:760px){.sk{grid-template-columns:1fr 1fr}}
+.sk div{padding:22px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:4px 16px}
+.sk b{font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.sk span{font:12px "JetBrains Mono",monospace;color:var(--faint)}
+.sk p{grid-column:1/-1;color:var(--muted);font-size:15px}
+.cases{text-align:center;margin-top:120px}
+.cases .c1{font-size:clamp(24px,4vw,44px);font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:1.15}
+.cases .c1 a{font-weight:800;color:#1f5bff;text-decoration:none;text-transform:none;letter-spacing:-.02em;margin-left:.2em}
+.cases .c2{font-size:clamp(22px,3.6vw,40px);font-weight:300;text-transform:uppercase;line-height:1.2;margin-top:6px}
+.cases .c2 b{font-weight:700}
+.cases .c3{font-size:12px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase;margin-top:18px}
+@media(max-width:520px){.hero-sig{font-size:44px}.hx h1{font-size:28px}.say .l1 .co-pill{border-width:2px;box-shadow:0 3px 0 var(--fg)}h1{font-size:22px}main{padding-top:48px}.xp-top{flex-direction:column;gap:0}.meta{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -179,17 +220,41 @@ const $ = s => document.querySelector(s);
 const ep = `https://${DATA.domain}/api/mcp`;
 const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 
+const ICO = {
+  phone:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#3ddc84" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg>',
+  grid:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2"><path d="M12 2l4 4-4 4-4-4zM6 8l4 4-4 4-4-4zM18 8l4 4-4 4-4-4zM12 14l4 4-4 4-4-4z"/></svg>',
+  globe:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>'
+};
+
 const pages = {
-  home: () => `
-    <div class="hero">
-    <a class="sig hero-sig" href="#/" aria-label="Home">${esc(DATA.fullName||DATA.name)}</a>
-    <h1>${esc(DATA.headline)} <span class="m">${esc(DATA.headlineMuted)}</span></h1>
-    <p class="lead">${esc(DATA.intro)}</p>
-    <div class="cta-row"><a class="btn" href="#/mcp">Ask AI <span aria-hidden="true">→</span></a>${DATA.cv?`<a class="btn btn-ghost" href="${esc(DATA.cv)}" download="Muhammad-Aftab-Lead-Product-Designer-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>`:''}${DATA.linkedin?`<a class="btn btn-ghost" href="${esc(DATA.linkedin)}" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>`:''}</div>
+  home: () => { const H = DATA.home||{}, pub = DATA.work.filter(w=>!w.draft), pill = a => (a||[]).map(n=>`<span class="co-pill">${esc(n)}</span>`).join(' '); return `
+    <div class="hx wide">
+      <a class="sig hero-sig" href="#/" aria-label="Home">${esc(DATA.fullName||DATA.name)}</a>
+      <h1 class="up"><b>${esc((H.heroBold||[])[0]||'')}</b><span class="x">×</span><b>${esc((H.heroBold||[])[1]||'')}</b> ${esc(H.heroTitle||'')}</h1>
+      <p class="lead">${esc(H.heroSub||DATA.intro)}</p>
+      <div class="cta-row">${DATA.contact&&DATA.contact.whatsapp?`<a class="btn" href="https://wa.me/${esc(DATA.contact.whatsapp.replace(/\D/g,''))}" target="_blank" rel="noopener">Message on WhatsApp <span aria-hidden="true">→</span></a>`:''}${DATA.cv?`<a class="btn btn-ghost" href="${esc(DATA.cv)}" download="Muhammad-Aftab-Lead-Product-Designer-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>`:''}${DATA.linkedin?`<a class="btn btn-ghost" href="${esc(DATA.linkedin)}" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>`:''}</div>
+      ${H.heroNote?`<div class="hx-note">${DATA.photo?`<img src="${esc(DATA.photo)}" alt="${esc(DATA.name)}" width="44" height="44">`:''}<span>${esc(H.heroNote)}</span></div>`:''}
     </div>
-    <section><h2>Work</h2>
-      <ol class="work">${DATA.work.filter(w=>!w.draft).slice(0,3).map(workItem).join('')}</ol>
-      ${DATA.work.filter(w=>!w.draft).length>3?`<a class="view-all" href="#/projects">View all projects (${DATA.work.filter(w=>!w.draft).length}) →</a>`:''}
+    <section class="spec wide">
+      <div class="dom">${(H.domains||[]).map(esc).join('<i>/</i>')}</div>
+      <h2 class="big"><b>I specialize in</b> ${ICO.phone} mobile app design, ${ICO.grid} design systems and complex ${ICO.globe} web dashboards for commerce and finance</h2>
+      <p class="open">${esc(H.open||'')}</p>
+    </section>
+    <section class="say wide" aria-label="About me">
+      <div class="l1">I led design at ${pill(H.ledAt)}, designed at ${pill(H.designedAt)}, previously ${pill(H.previously)}.</div>
+      <div class="l2">I <span class="hl b">listen</span> to users &amp; teams, <span class="hl p">think</span> product first, and <span class="hl g">ship</span> the design &amp; the code to <span class="hl o">${esc(H.reach||'')}</span> people.</div>
+    </section>
+    <section class="skills wide"><h2 class="t">Skills</h2>
+      <div class="sk">${(H.skills||[]).map((s,k)=>`<div><b>${esc(s.title)}</b><span>${String(k+1).padStart(2,'0')}</span><p>${esc(s.text)}</p></div>`).join('')}</div>
+    </section>
+    <section class="cases wide">
+      <div class="c1">Selected case studies${H.behance?`<a href="${esc(H.behance)}" target="_blank" rel="noopener">Bēhance</a>`:''}</div>
+      <div class="c2">I have more than <b>${esc(H.years||'8')} years of experience</b></div>
+      <div class="c3">Full-time · Remote · Freelance · Personal projects</div>
+    </section>
+    <section style="margin-top:48px">
+      <ol class="work">${pub.slice(0,3).map(workItem).join('')}</ol>
+      ${pub.length>3?`<a class="view-all" href="#/projects">View all projects (${pub.length}) →</a>`:''}
     </section>
     <section><h2>Experience</h2>
       ${DATA.experience.map(x=>`
@@ -198,7 +263,7 @@ const pages = {
           <div class="role">${esc(x.role)}</div>
           <p>${esc(x.text)}</p>
         </div>`).join('')}
-    </section>`,
+    </section>`; },
 
   projects: () => `
     <div class="hero"><div class="eyebrow">Work · ${DATA.work.filter(w=>!w.draft).length}</div>
