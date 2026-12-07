@@ -45,8 +45,8 @@ const DATA = {
       text:"Designed the CoinW crypto trading app across onboarding, market exploration, spot trading, portfolio and account management. Simplified complex trading workflows, kept UI patterns consistent across the app, and partnered with product and engineering to ship user-centered solutions." },
     { company:"Ajencia", tag:"eCommerce for UK clients, remote", date:"Sep 2020 – May 2023", role:"Product Designer (part-time)",
       text:"Designed eCommerce websites and mobile experiences for UK clients, including Grable, Glam 7 and MOOV.US. Improved product pages, cart and checkout flows for conversion, taking projects from user flows to polished, developer-ready UI." },
-    { company:"Dinosoftlabs", tag:"Food delivery & grocery apps, Lahore", date:"Oct 2018 – Jul 2021", role:"UX/UI Designer",
-      text:"Designed 50+ mobile apps and web interfaces across food delivery, grocery and marketplace platforms, including GoDelivery, Freshly Grocery, Foodies, Groupy and Binder, covering end-to-end flows, wireframes and responsive UI." },
+    { company:"Dinosoftlabs", tag:"Food delivery & grocery apps, Lahore", date:"Oct 2018 – Jul 2021", role:"Lead UI/UX Designer (promoted from UI/UX Designer)",
+      text:"Designed 50+ mobile apps and web interfaces across food delivery, grocery and marketplace platforms, including GoDeliver, Freshly Grocery, Foodies, Groupy and Binder, covering end-to-end flows, wireframes and responsive UI. Joined as UI/UX Designer and was promoted to Lead UI/UX Designer after one year." },
   ],
 
   skills: {

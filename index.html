@@ -67,8 +67,12 @@ h2{font-size:14px;font-weight:500;color:var(--faint);margin-bottom:20px}
 .xp .co small{color:var(--muted);font-weight:400;margin-left:8px}
 .xp .d{color:var(--faint);font-size:13px;white-space:nowrap}
 .xp .role{color:var(--muted);font-size:14px}
-.xp p{color:var(--muted);font-size:14px;margin-top:6px;max-height:0;overflow:hidden;transition:max-height .35s ease}
-.xp:hover p,.xp:focus-within p{max-height:200px}
+.xp p{color:var(--muted);font-size:14px;margin-top:6px}
+.xp-wide .xp{padding:28px 0}
+.xp-wide .xp b{font-size:20px;font-weight:700}
+.xp-wide .xp .role{font-size:15px;color:var(--fg);margin-top:4px}
+.xp-wide .xp p{font-size:15px;line-height:1.65;max-width:820px;margin-top:10px}
+.xp-wide .xp .d{font-size:14px}
 .work{list-style:none;display:grid;gap:40px}
 .view-all{display:inline-flex;align-items:center;gap:8px;margin-top:36px;padding:12px 20px;border-radius:999px;border:1px solid var(--line);color:var(--fg);text-decoration:none;font-size:14px;font-weight:500}
 .view-all:hover{background:var(--card)}
@@ -157,17 +161,19 @@ footer a{color:var(--faint)}
 .cs-row{list-style:none;display:grid;grid-template-columns:1fr;gap:22px;align-items:center;padding:8px 0}
 @media(min-width:760px){.cs-row{grid-template-columns:1.25fr 1fr;gap:64px}}
 .work.rows{gap:96px}
-.cs-row .frame{position:relative;padding:8px}
+.cs-row .frame{position:relative}
 .cs-row .frame i{position:absolute;width:11px;height:11px;color:var(--faint)}
 .cs-row .frame i:before,.cs-row .frame i:after{content:"";position:absolute;background:currentColor}
 .cs-row .frame i:before{left:5px;top:0;width:1px;height:11px}.cs-row .frame i:after{top:5px;left:0;height:1px;width:11px}
 .cs-row .tl{left:-5px;top:-5px}.cs-row .tr{right:-5px;top:-5px}.cs-row .bl{left:-5px;bottom:-5px}.cs-row .br{right:-5px;bottom:-5px}
-.cs-row .thumb{border-radius:4px}
+.cs-row .thumb{border-radius:18px}
 .cs-row a.img{display:block;text-decoration:none}
 .cs-row a.img:hover .thumb{transform:scale(1.01)}
 .cs-row .cat{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-.cs-row h3{font-size:clamp(26px,3.2vw,38px);font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:1.15;margin-top:10px}
-.cs-row p{color:var(--muted);font-size:16px;line-height:1.65;margin-top:16px}
+.cs-row h3{font-size:clamp(26px,3.2vw,38px);font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.15;margin-top:10px}
+.cs-row p{color:var(--muted);font-size:15px;line-height:1.65;margin-top:12px}
+.cs-row p.sub{color:var(--fg);font-size:17px;font-weight:500;margin-top:14px}
+.work a.cs-btn{display:inline-flex;margin-top:24px}
 .vc{position:relative;display:inline-block;margin-top:28px;padding:16px 30px;font:600 14px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--fg);border:1px dashed var(--line);transition:background .2s}
 .work a.vc{display:inline-block}
 .vc:hover{background:var(--card)}
@@ -180,23 +186,25 @@ footer a{color:var(--faint)}
 .wide{width:min(1040px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}
 .up{text-transform:uppercase;letter-spacing:.02em}
 .hx{text-align:center;padding:24px 0 8px}
-.hx h1{font-size:clamp(30px,5.4vw,58px);line-height:1.12;font-weight:300;letter-spacing:.01em;margin-top:8px}
-.hx h1 b{font-weight:600}
-.hx h1 .x{font-weight:200;opacity:.7;margin:0 .12em}
+.hx h1{font-size:clamp(30px,5.4vw,58px);line-height:1.12;font-weight:700;letter-spacing:.01em;margin-top:8px}
+.hx h1 b{font-weight:700}
+.hx h1 .x{font-weight:400;opacity:.45;margin:0 .14em}
 .hx .lead{font-size:clamp(15px,1.6vw,18px);max-width:640px;margin:22px auto 0}
 .hx-note{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:40px;color:var(--muted);font-size:14px;text-align:left}
 .hx-note img{width:44px;height:44px;border-radius:50%;object-fit:cover;filter:grayscale(1)}
 .spec{text-align:center;margin-top:120px}
 .spec .dom{font-size:12px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase}
 .spec .dom i{font-style:normal;margin:0 10px;opacity:.6}
-.spec h2.big{color:var(--fg);font-size:clamp(24px,4vw,44px);line-height:1.22;font-weight:300;text-transform:uppercase;margin:18px auto 0;max-width:980px}
-.spec h2.big b{font-weight:600}
+.spec h2.big{color:var(--fg);font-size:clamp(24px,4vw,44px);line-height:1.22;font-weight:700;text-transform:uppercase;margin:18px auto 0;max-width:980px;letter-spacing:-.005em}
+.spec h2.big b{font-weight:700}
 .ico{display:inline-block;width:.9em;height:.9em;vertical-align:-.08em;margin:0 .12em}
 .spec .open{color:var(--muted);max-width:640px;margin:24px auto 0;font-size:16px}
 .say{margin-top:110px;text-align:center;font-weight:700;letter-spacing:-.035em;line-height:1.18}
-.say .l1{font-size:clamp(24px,4.2vw,46px);color:var(--faint);line-height:1.6;max-width:980px;margin:0 auto}
+.say .l1{font-size:clamp(20px,3.6vw,40px);color:var(--faint);line-height:1.6;max-width:980px;margin:0 auto}
 .say .nw{white-space:nowrap}
-.say .l2{font-size:clamp(32px,6.4vw,74px);color:var(--fg);margin-top:40px;line-height:1.32}
+.say .l2{font-size:clamp(23px,5.6vw,62px);color:var(--fg);margin-top:48px;line-height:1.25}
+.say .ln{display:block;margin:.12em 0}
+.say{padding:72px 24px;border-radius:32px;background:var(--card)}
 .co-pill{display:inline-block;font-size:.62em;font-weight:600;letter-spacing:-.01em;color:var(--fg);border:3px solid var(--fg);border-radius:999px;padding:.12em .6em .18em;margin:0 .14em;vertical-align:.12em;box-shadow:0 4px 0 var(--fg);background:var(--bg)}
 .hl{display:inline-block;padding:0 .32em .06em;border-radius:.5em;color:#fff;margin:.08em .12em;transform:rotate(-2deg)}
 .hl.b{background:linear-gradient(180deg,#5b72ff,#2b44e8)}
@@ -204,7 +212,7 @@ footer a{color:var(--faint)}
 .hl.g{background:linear-gradient(180deg,#c8ec6a,#9fd33c);color:#111}
 .hl.o{background:var(--bg);color:var(--fg);border:3px solid var(--fg);box-shadow:0 4px 0 var(--fg);transform:rotate(1deg)}
 .skills{margin-top:120px}
-.skills h2.t{color:var(--fg);font-size:clamp(26px,3.6vw,38px);font-weight:300;text-transform:uppercase;letter-spacing:.02em;margin-bottom:12px}
+.skills h2.t{color:var(--fg);font-size:clamp(26px,3.6vw,38px);font-weight:700;text-transform:uppercase;letter-spacing:.02em;margin-bottom:12px}
 .sk{display:grid;grid-template-columns:1fr;column-gap:56px}
 @media(min-width:760px){.sk{grid-template-columns:1fr 1fr}}
 .sk div{padding:22px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:4px 16px}
@@ -214,7 +222,7 @@ footer a{color:var(--faint)}
 .cases{text-align:center;margin-top:120px}
 .cases .c1{font-size:clamp(24px,4vw,44px);font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:1.15}
 .cases .c1 a{font-weight:800;color:#1f5bff;text-decoration:none;text-transform:none;letter-spacing:-.02em;margin-left:.2em}
-.cases .c2{font-size:clamp(22px,3.6vw,40px);font-weight:300;text-transform:uppercase;line-height:1.2;margin-top:6px}
+.cases .c2{font-size:clamp(22px,3.6vw,40px);font-weight:700;text-transform:uppercase;line-height:1.2;margin-top:6px}
 .cases .c2 b{font-weight:700}
 .cases .c3{font-size:12px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase;margin-top:18px}
 @media(max-width:520px){.hero-sig{font-size:44px}.hx h1{font-size:28px}.say .l1 .co-pill{border-width:2px;box-shadow:0 3px 0 var(--fg)}h1{font-size:22px}main{padding-top:48px}.xp-top{flex-direction:column;gap:0}.meta{grid-template-columns:1fr 1fr}}
@@ -266,7 +274,7 @@ const pages = {
     </section>
     <section class="say wide" aria-label="About me">
       <div class="l1">I led design at ${pillP(H.ledAt,',')} designed at ${pillP(H.designedAt,',')} previously ${pillP(H.previously,'.')}</div>
-      <div class="l2">I <span class="hl b">listen</span> to users &amp; teams, <span class="hl p">think</span> product first, and <span class="hl g">ship</span> the design &amp; the code to <span class="hl o">${esc(H.reach||'')}</span> people.</div>
+      <div class="l2"><span class="ln">I <span class="hl b">listen</span> to users &amp; teams,</span><span class="ln"><span class="hl p">think</span> product first, and</span><span class="ln"><span class="hl g">ship</span> the design &amp; the code</span><span class="ln">to <span class="hl o">${esc(H.reach||'')}</span> people.</span></div>
     </section>
     <section class="skills wide"><h2 class="t">Skills</h2>
       <div class="sk">${(H.skills||[]).map((s,k)=>`<div><b>${esc(s.title)}</b><span>${String(k+1).padStart(2,'0')}</span><p>${esc(s.text)}</p></div>`).join('')}</div>
@@ -280,7 +288,7 @@ const pages = {
       <ol class="work rows">${pub.slice(0,3).map(csRow).join('')}</ol>
       ${pub.length>3?`<div class="cases-more"><a class="view-all" href="#/projects">View all projects (${pub.length}) →</a></div>`:''}
     </section>
-    <section><h2>Experience</h2>
+    <section class="skills wide xp-wide"><h2 class="t">Experience</h2>
       ${DATA.experience.map(x=>`
         <div class="xp" tabindex="0">
           <div class="xp-top"><span class="co"><b>${esc(x.company)}</b><small>${esc(x.tag)}</small></span><span class="d">${esc(x.date)}</span></div>
@@ -401,11 +409,10 @@ function art(type){
 function csRow(w){
   const parts=(w.eyebrow||'').split('·').map(s=>s.trim()), cat=parts[1]||parts[0]||'Case study';
   const ci=(w.title||'').indexOf(':'), name=ci>0?w.title.slice(0,ci):w.title, desc=ci>0?w.title.slice(ci+1).trim():(w.summary||'');
-  const c='<i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i>';
   return `<li class="cs-row">
-    <a class="img" href="#/work/${w.slug}" aria-label="${esc(name)}"><div class="frame">${c}<div class="thumb" style="background:${w.color}">${(w.thumb||w.cover)?`<img src="${esc(w.thumb||w.cover)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"${w.thumb&&w.cover?` onerror="this.onerror=null;this.src='${esc(w.cover)}'"`:''}>`:esc(w.mark)}${w.badge?`<span class="badge">${esc(w.badge)}</span>`:''}</div></div></a>
-    <div><div class="cat">${esc(cat)}</div><h3>${esc(name)}</h3><p>${esc(desc.charAt(0).toUpperCase()+desc.slice(1))}</p>
-    <a class="vc" href="#/work/${w.slug}">${c}View case</a></div>
+    <a class="img" href="#/work/${w.slug}" aria-label="${esc(name)}"><div class="frame"><div class="thumb" style="background:${w.color}">${(w.thumb||w.cover)?`<img src="${esc(w.thumb||w.cover)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"${w.thumb&&w.cover?` onerror="this.onerror=null;this.src='${esc(w.cover)}'"`:''}>`:esc(w.mark)}${w.badge?`<span class="badge">${esc(w.badge)}</span>`:''}</div></div></a>
+    <div><div class="cat">${esc(cat)}</div><h3>${esc(name)}</h3><p class="sub">${esc(desc.charAt(0).toUpperCase()+desc.slice(1))}</p>${w.summary?`<p>${esc(w.summary)}</p>`:''}
+    <a class="btn btn-ghost cs-btn" href="#/work/${w.slug}">View case study <span aria-hidden="true">→</span></a></div>
   </li>`}
 
 function workItem(w){return `
