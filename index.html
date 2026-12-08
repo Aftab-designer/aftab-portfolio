@@ -202,9 +202,8 @@ footer a{color:var(--faint)}
 .say{margin-top:110px;text-align:center;font-weight:700;letter-spacing:-.035em;line-height:1.18}
 .say .l1{font-size:clamp(20px,3.6vw,40px);color:var(--faint);line-height:1.6;max-width:980px;margin:0 auto}
 .say .nw{white-space:nowrap}
-.say .l2{font-size:clamp(23px,5.6vw,62px);color:var(--fg);margin-top:48px;line-height:1.25}
+.say .l2{font-size:clamp(23px,5.6vw,62px);color:var(--fg);margin-top:0;line-height:1.25}
 .say .ln{display:block;margin:.12em 0}
-.say{padding:72px 24px;border-radius:32px;background:var(--card)}
 .co-pill{display:inline-block;font-size:.62em;font-weight:600;letter-spacing:-.01em;color:var(--fg);border:3px solid var(--fg);border-radius:999px;padding:.12em .6em .18em;margin:0 .14em;vertical-align:.12em;box-shadow:0 4px 0 var(--fg);background:var(--bg)}
 .hl{display:inline-block;padding:0 .32em .06em;border-radius:.5em;color:#fff;margin:.08em .12em;transform:rotate(-2deg)}
 .hl.b{background:linear-gradient(180deg,#5b72ff,#2b44e8)}
@@ -273,7 +272,6 @@ const pages = {
       <p class="open">${esc(H.open||'')}</p>
     </section>
     <section class="say wide" aria-label="About me">
-      <div class="l1">I led design at ${pillP(H.ledAt,',')} designed at ${pillP(H.designedAt,',')} previously ${pillP(H.previously,'.')}</div>
       <div class="l2"><span class="ln">I <span class="hl b">listen</span> to users &amp; teams,</span><span class="ln"><span class="hl p">think</span> product first, and</span><span class="ln"><span class="hl g">ship</span> the design &amp; the code</span><span class="ln">to <span class="hl o">${esc(H.reach||'')}</span> people.</span></div>
     </section>
     <section class="skills wide"><h2 class="t">Skills</h2>
