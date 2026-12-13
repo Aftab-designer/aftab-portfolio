@@ -245,7 +245,7 @@ const DATA = {
     { slug:"nx", dark:true, eyebrow:"Nx · Developer tools · Brand and product UI", date:"",
       title:"Nx: product UI kit, brand system and website for a developer platform",
       color:"linear-gradient(135deg,#0b0d1a,#2b59ff)", mark:"Nx",
-      cover:"images/fintech-ds/brand-system.webp", thumb:"images/fintech-ds/brand-system.webp",
+      cover:"images/fintech-ds/website-poster.jpg", thumb:"images/fintech-ds/website-poster.jpg",
       heroVideo:"images/fintech-ds/website.mp4", heroPoster:"images/fintech-ds/website-poster.jpg",
       summary:"Nx helps teams keep big code repositories fast, locally and in CI. I designed a dark, technical visual language for it: a UI kit for the Nx Cloud product, a brand system with colours, type and motion, a brand guidelines site and the marketing website.",
       stats:[ {value:"3", label:"colour ramps: primary, cloud and neutral"},
