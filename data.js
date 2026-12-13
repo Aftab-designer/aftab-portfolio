@@ -11,6 +11,24 @@ const DATA = {
   headlineMuted: "Lead Product Designer & Builder, based in Riyadh.",
   intro: "For 8+ years, I've designed the moments where people shop, pay and trade, from eCommerce checkouts in Riyadh to crypto exchanges in Dubai. I turn complex journeys into simple, high-converting experiences, backed by scalable design systems and AI-powered workflows.",
   home: {
+    titles: ["Lead Product Designer", "Product Designer & Builder", "eCommerce UX Designer", "Fintech Product Designer", "Design Systems Lead"],
+    intro3: [
+      { title: "Hi, I'm Aftab", text: "Lead Product Designer based in Riyadh, with 8+ years across eCommerce, fintech and trading." },
+      { title: "I design and build products", text: "From research and UX strategy to Figma, design systems and, when needed, shipped code." },
+      { title: "Products used by millions", text: "I led design for Jazi, a Saudi eCommerce app that grew to 1 million users." }
+    ],
+    logos: ["Jazi", "CRX", "TinyTrader", "CoinW", "Ajencia", "Dinosoftlabs"],
+    statement: "I design from real user and business problems, not guesswork. These are the kinds of things I design and ship:",
+    chips: ["Checkout flow", "Design system", "Trading dashboard", "Admin dashboard", "Product page", "KYC onboarding", "Order tracking", "Arabic RTL", "Virtual cards", "Returns flow"],
+    cats: {
+      jazi: ["eCommerce", "Mobile app", "Design system"], crx: ["Fintech", "Mobile app", "Website"], wayment: ["Fintech", "Mobile app", "Design system"],
+      freshly: ["eCommerce", "Mobile app"], "teds-health": ["Website", "SaaS"], billdr: ["Mobile app", "Design system", "SaaS"],
+      foodies: ["eCommerce", "Mobile app"], "foodies-restaurant": ["Mobile app"], godeliver: ["Mobile app"], tankhaw: ["Mobile app"],
+      iventions: ["Website"], kwala: ["SaaS"], glam: ["Website", "Mobile app", "Design system"]
+    },
+    bio: "I'm Muhammad Aftab, a Lead Product Designer based in Riyadh. For 8+ years I've designed the moments where people shop, pay and trade, for users in Saudi Arabia, the UAE, Malaysia, the UK and Pakistan. I like owning a product end to end, and I build what I design: CRX, an AI trading platform, is a product I designed and built myself, frontend, backend and apps.",
+    quote: "Good design is invisible: users simply get things done, and the business sees the results.",
+    tools: ["Figma", "FigJam", "Framer", "Webflow", "Claude", "Cursor", "Maze", "Miro", "Google Analytics", "Hotjar", "Mixpanel", "Amplitude"],
     heroBold: ["DESIGN", "BUILD"],
     heroTitle: "FOR COMMERCE, MONEY AND TRUST",
     heroSub: "I design and build eCommerce apps, fintech platforms and design systems for products used by millions.",
