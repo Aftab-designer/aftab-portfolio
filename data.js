@@ -207,7 +207,7 @@ const DATA = {
     { slug:"fintech-ds", dark:true, eyebrow:"Fintech · Design system · Web, iOS and Android", date:"",
       title:"Fintech Design System: one scalable system for financial products on web, iOS and Android",
       color:"linear-gradient(135deg,#1c1a2e,#7b5cff)", mark:"Fintech Design System",
-      cover:"images/fintech-ds/screens-1.webp", thumb:"images/fintech-ds/thumb-mockup.webp",
+      cover:"images/fintech-ds/thumb-mockup.webp", thumb:"images/fintech-ds/thumb-mockup.webp",
       summary:"I developed a design system for mobile applications and websites. It is built mainly for financial products, with industry-specific components such as product cards, charts and tables. The system includes Figma components, documentation, a web implementation in React and a mobile implementation in React Native.",
       stats:[ {value:"40+", label:"basic components with all states, documentation and animation"},
               {value:"20+", label:"fintech-specific components: product cards, charts, tables and more"},
