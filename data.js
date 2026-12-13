@@ -207,7 +207,7 @@ const DATA = {
     { slug:"fintech-ds", dark:true, eyebrow:"Fintech DS · Crypto trading · Design system", date:"",
       title:"Fintech DS: a design system for a crypto trading app on iOS and Android",
       color:"linear-gradient(135deg,#1c1a2e,#7b5cff)", mark:"Fintech DS",
-      cover:"images/fintech-ds/screens-1.webp", thumb:"images/fintech-ds/thumb.webp",
+      cover:"images/fintech-ds/screens-1.webp", thumb:"images/fintech-ds/thumb-mockup.webp",
       summary:"A complete design system for a crypto trading app: colour variables for light and dark themes, type scales for iOS and Android, spacing tokens, and a full component library that goes from simple buttons to live market widgets and trading screens.",
       stats:[ {value:"2", label:"platforms, iOS and Android, from one system"},
               {value:"2", label:"themes, light and dark, driven by variables"},
