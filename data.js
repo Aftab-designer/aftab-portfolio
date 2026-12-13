@@ -11,6 +11,25 @@ const DATA = {
   headlineMuted: "Lead Product Designer & Builder, based in Riyadh.",
   intro: "For 8+ years, I've designed the moments where people shop, pay and trade, from eCommerce checkouts in Riyadh to crypto exchanges in Dubai. I turn complex journeys into simple, high-converting experiences, backed by scalable design systems and AI-powered workflows.",
   home: {
+    heroBlocks: [
+      { title: "Hi, I'm Aftab", text: "Lead Product Designer by trade, builder by habit. I ship eCommerce and fintech products from the first problem to working code." },
+      { title: "I design and build products", text: "Mobile apps, web platforms and admin dashboards for eCommerce, fintech and trading, from real user needs to launch." },
+      { title: "Product design and front-end development", text: "Research, UX and visual design in Figma, then front-end code to ship it. I also build full products, like CRX, from the apps to the backend." }
+    ],
+    journey: [
+      ["Product Designer & Builder", "CRX", "Riyadh, Saudi Arabia", "2026–Now"],
+      ["Lead Product Designer / Head of Design", "Jazi", "Riyadh, Saudi Arabia", "2025–Now"],
+      ["Lead Product Designer", "TinyTrader", "Kuala Lumpur, Malaysia", "2024–25"],
+      ["Product Designer", "CoinW", "Dubai, UAE", "2023–24"],
+      ["Product Designer (part-time)", "Ajencia", "United Kingdom, remote", "2020–23"],
+      ["Lead UI/UX Designer", "Dinosoftlabs", "Lahore, Pakistan", "2019–21"],
+      ["UI/UX Designer", "Dinosoftlabs", "Lahore, Pakistan", "2018–19"]
+    ],
+    logoIcons: [["figma","Figma"],["sketch","Sketch"],["adobe","Adobe"],["notion","Notion"],["clickup","ClickUp"],["slack","Slack"],
+      ["miro","Miro"],["claude","Claude"],["openai","ChatGPT"],["cursor","Cursor","latest"],["mixpanel","Mixpanel"],["maze","Maze"],
+      ["github","GitHub"],["gitlab","GitLab"],["storybook","Storybook"],["vercel","Vercel"],["framer","Framer"],["webflow","Webflow"],
+      ["shopify","Shopify"],["supabase","Supabase"],["cloudflare","Cloudflare"],["hotjar","Hotjar"],["googleanalytics","Google Analytics"],["adobephotoshop","Photoshop"],
+      ["tableau","Tableau"],["zapier","Zapier"],["googletagmanager","Google Tag Manager"],["mailchimp","Mailchimp"],["intercom","Intercom"],["xcode","Xcode"]],
     titles: ["Lead Product Designer", "Product Designer & Builder", "eCommerce UX Designer", "Fintech Product Designer", "Design Systems Lead"],
     intro3: [
       { title: "Hi, I'm Aftab", text: "Lead Product Designer based in Riyadh, with 8+ years across eCommerce, fintech and trading." },

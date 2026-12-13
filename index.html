@@ -159,6 +159,31 @@ footer a{color:var(--faint)}
 
 
 
+
+/* ---- v4 ---- */
+.full{width:min(1320px,calc(100vw - 48px));position:relative;left:50%;transform:translateX(-50%)}
+.h3-av{width:min(380px,78vw);margin:0 auto}
+.h3-av svg{width:100%;height:auto;display:block}
+.h3-right{gap:18px;max-width:460px}
+.h3-right li b{display:block;font-weight:400;color:var(--faint);transition:color .4s;cursor:pointer}
+.h3-right li.on b{color:var(--fg)}
+.h3-right li p{font-size:.86em;line-height:1.6;color:var(--muted);max-height:0;overflow:hidden;opacity:0;transition:max-height .5s ease,opacity .5s ease,margin .5s}
+.h3-right li.on p{max-height:200px;opacity:1;margin-top:8px}
+.jr-table{width:100%;border-collapse:collapse;margin-top:28px}
+.jr-table td{padding:22px 12px;border-bottom:1px solid var(--line);font-size:16px;vertical-align:top}
+.jr-table td:first-child{color:var(--fg);font-weight:500;font-size:18px;padding-left:0}
+.jr-table td:not(:first-child){color:var(--muted)}
+.jr-table td:last-child{text-align:right;white-space:nowrap;padding-right:0}
+@media(max-width:700px){.jr-table tr{display:grid;grid-template-columns:1fr auto;padding:16px 0;border-bottom:1px solid var(--line)}.jr-table td{border:0;padding:2px 0}.jr-table td:nth-child(2),.jr-table td:nth-child(3){grid-column:1/-1;font-size:14px}.jr-table td:last-child{grid-row:1;grid-column:2}}
+.jr-h{font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.02em;margin-top:90px}
+.logos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 24px;margin:48px 0 64px;justify-items:start}
+@media(min-width:620px){.logos-grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.logos-grid{grid-template-columns:repeat(6,1fr)}}
+.logos-grid img{width:44px;height:44px;opacity:.62;filter:grayscale(1);transition:opacity .2s,transform .2s}
+.logos-grid img:hover{opacity:1;transform:translateY(-2px)}
+:root[data-theme="dark"] .logos-grid img{filter:grayscale(1) invert(1)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .logos-grid img{filter:grayscale(1) invert(1)}}
+.ab-full .ab-bio{font-size:clamp(18px,1.8vw,22px);max-width:900px}
 /* ---- v3 header + hero ---- */
 body{background:linear-gradient(180deg,#dcebfb 0,#eef5fd 340px,var(--bg) 760px) no-repeat,var(--bg)}
 :root[data-theme="dark"] body{background:linear-gradient(180deg,#0f1a2a 0,#0e131b 340px,var(--bg) 760px) no-repeat,var(--bg)}
@@ -181,7 +206,7 @@ a.call-pill:hover{color:#fff;transform:translateY(-1px)}
 @media(max-width:520px){header nav{gap:6px}.pill-nav{padding:4px;gap:2px}.pill-nav a{width:36px;height:36px}.cp-ic{width:36px;height:36px}a.call-pill{padding:4px 14px 4px 4px;font-size:14px;gap:8px}}
 .hero3{display:grid;grid-template-columns:1fr;gap:36px;align-items:center;padding:56px 0 24px;text-align:center}
 @media(min-width:900px){.hero3{grid-template-columns:1.3fr .85fr 1fr;text-align:left;gap:28px;padding:110px 0 40px}}
-.h3-title{font-size:clamp(28px,3vw,42px);line-height:1.08;font-weight:700;letter-spacing:-.035em;margin-top:20px}
+.h3-title{font-size:clamp(30px,3.6vw,54px);line-height:1.08;font-weight:700;letter-spacing:-.035em;margin-top:20px}
 .hero3 .h2-rot{height:2.4em}
 .hero3 .h2-track{animation-name:rot2}
 .hero3 .h2-track span{height:2.4em;white-space:normal;display:flex;align-items:flex-start}
@@ -408,22 +433,15 @@ const pages = {
           <a class="wk-more" href="#/work/${w.slug}">Learn more <span aria-hidden="true">→</span></a>
         </div></article>`; };
     return `
-    <section class="hero3 wide" id="top">
+    <section class="hero3 full" id="top">
       <div class="h3-left">
         <div class="h2-kicker"><span class="dot"></span> Available for work</div>
         <h1 class="h3-title"><span class="h2-rot" aria-label="${esc((H.titles||[]).join(', '))}"><span class="h2-track">${[...(H.titles||[]),(H.titles||[])[0]||''].map(t=>`<span>${esc(t)}</span>`).join('')}</span></span></h1>
         <div class="h3-cta"><a class="btn btn-ghost h3-b1" href="#/" data-s="about">About me</a><a class="btn h3-b2" href="#/" data-s="works">See my work <span aria-hidden="true">↗</span></a></div>
       </div>
-      <div class="h3-mid">${DATA.photo?`<div class="h3-ph"><img src="${esc(DATA.photo)}" alt="${esc(DATA.fullName||DATA.name)}"></div>`:''}</div>
-      <ul class="h3-right">
-        <li>Hi, I'm Aftab</li>
-        <li>I design and build products</li>
-        <li class="on">Product design and front-end development</li>
-        <li class="d">Research, UX and visual design in Figma, then front-end code to ship it. I also build full products, like CRX, from the apps to the backend.</li>
-      </ul>
+      <div class="h3-mid"><div class="h3-av" role="img" aria-label="Illustration of Muhammad Aftab"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" fill="none" stroke="#111" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">  <path d="M40 420 C46 352 86 318 150 304 L250 304 C314 318 354 352 360 420 Z" fill="#2a2a2a"/> <path d="M138 306 C150 352 250 352 262 306" fill="#1b1b1b"/> <path d="M170 330 L166 382" stroke-width="5"/><circle cx="166" cy="388" r="5" fill="#f4f4f4" stroke-width="4"/> <path d="M230 330 L234 382" stroke-width="5"/><circle cx="234" cy="388" r="5" fill="#f4f4f4" stroke-width="4"/>  <path d="M168 262 L168 306 C184 318 216 318 232 306 L232 262" fill="#f7f6f3"/>  <path d="M110 176 C86 168 82 214 112 226" fill="#f7f6f3"/> <path d="M290 176 C314 168 318 214 288 226" fill="#f7f6f3"/>  <path d="M112 150 C112 92 150 70 200 70 C250 70 288 92 288 150 L288 196 C288 262 250 292 200 292 C150 292 112 262 112 196 Z" fill="#f7f6f3"/>  <path d="M114 196 C118 214 124 232 134 246 C150 270 172 286 200 288 C228 286 250 270 266 246 C276 232 282 214 286 196 C276 222 262 232 246 232 C232 222 218 218 200 218 C182 218 168 222 154 232 C138 232 124 222 114 196 Z" fill="#3a3a3a" stroke-width="6"/> <path d="M176 248 C188 254 212 254 224 248" stroke="#f7f6f3" stroke-width="5"/>  <g transform="translate(400 0) scale(-1 1)"><path d="M104 162 C92 104 116 56 172 44 C206 36 236 44 254 52 C262 40 280 40 288 52 C304 66 306 96 298 128 C292 150 290 160 288 166 C282 132 270 116 252 108 C232 124 204 128 178 120 C150 112 130 122 120 142 C114 154 110 162 104 162 Z" fill="#222"/> <path d="M170 64 C196 54 232 58 252 76" stroke="#555" stroke-width="5"/></g>  <path d="M140 150 C152 140 168 140 182 146" stroke-width="9"/> <path d="M218 146 C232 140 248 140 260 150" stroke-width="9"/>  <ellipse cx="160" cy="170" rx="9" ry="7" fill="#111" stroke="none"/> <ellipse cx="240" cy="170" rx="9" ry="7" fill="#111" stroke="none"/>  <path d="M202 176 C200 192 194 202 190 206 C196 210 206 210 212 206" stroke-width="6"/></svg></div></div>
+      <ul class="h3-right">${(H.heroBlocks||[]).map((b,k)=>`<li class="${k===0?'on':''}"><b>${esc(b.title)}</b><p>${esc(b.text)}</p></li>`).join('')}</ul>
     </section>
-
-    <section class="logos wide"><div class="lg-t">Led design at</div><div class="lg-row">${(H.logos||[]).map(n=>`<span>${esc(n)}</span>`).join('')}</div></section>
 
     <section class="stmt wide">
       <p class="stmt-t">${esc(H.statement||'')}</p>
@@ -439,24 +457,23 @@ const pages = {
       <div class="stats"><div><b>1M+</b><span>users on Jazi</span></div><div><b>${esc(H.years||'8')}+</b><span>years in product design</span></div><div><b>50+</b><span>apps designed</span></div></div>
     </section>
 
-    <section class="works wide" id="works">
+    <section class="works full" id="works">
       <h2 class="big-h">Works.</h2>
       <div class="filters" role="tablist">${['All',...allCats].map((c,k)=>`<button class="${k?'':'on'}" data-f="${esc(c)}">${esc(c)} <sup>${c==='All'?pub.length:pub.filter(w=>(cats[w.slug]||[]).includes(c)).length}</sup></button>`).join('')}</div>
       <div class="wk-grid">${pub.map(card).join('')}</div>${pub.length>6?`<div class="wk-all"><button class="btn btn-ghost" id="wkall">Show all ${pub.length} projects <span aria-hidden="true">↓</span></button></div>`:''}
     </section>
 
-    <section class="about wide" id="about">
+    <section class="about full ab-full" id="about">
       <h2 class="big-h">About.</h2>
-      <div class="ab-grid">
-        <div>${DATA.photo?`<img class="ab-ph" src="${esc(DATA.photo)}" alt="${esc(DATA.fullName||DATA.name)}">`:''}<p class="ab-bio">${esc(H.bio||DATA.intro)}</p>
-          <div class="cta-row ab-cta">${DATA.contact&&DATA.contact.whatsapp?`<a class="btn" href="https://wa.me/${esc(DATA.contact.whatsapp.replace(/\D/g,''))}" target="_blank" rel="noopener">Contact me <span aria-hidden="true">→</span></a>`:''}${DATA.linkedin?`<a class="btn btn-ghost" href="${esc(DATA.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>`:''}</div></div>
-        <div><div class="jr-t">Journey</div><ol class="journey">${(DATA.experience||[]).map(x=>`<li><span class="jr-d">${esc(x.date)}</span><div><b>${esc(x.company)}</b><span>${esc(x.role)}</span><p>${esc(x.text||'')}</p></div></li>`).join('')}</ol></div>
-      </div>
+      <p class="ab-bio">${esc(H.bio||DATA.intro)}</p>
+      <div class="cta-row ab-cta">${DATA.contact&&DATA.contact.whatsapp?`<a class="btn" href="https://wa.me/${esc(DATA.contact.whatsapp.replace(/\D/g,''))}" target="_blank" rel="noopener">Contact me <span aria-hidden="true">→</span></a>`:''}${DATA.linkedin?`<a class="btn btn-ghost" href="${esc(DATA.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>`:''}</div>
+      <h3 class="jr-h">Journey</h3>
+      <table class="jr-table"><tbody>${(H.journey||[]).map(j=>`<tr><td>${esc(j[0])}</td><td>${esc(j[1])}</td><td>${esc(j[2])}</td><td>${esc(j[3])}</td></tr>`).join('')}</tbody></table>
     </section>
 
-    <section class="stack wide" id="stack">
+    <section class="stack full" id="stack">
       <h2 class="big-h">Stack.</h2>
-      <div class="tools-grid">${(H.tools||[]).map(t=>`<div><span class="mono">${esc(t.split(' ').map(x=>x[0]).join('').slice(0,2))}</span>${esc(t)}</div>`).join('')}</div>
+      <div class="logos-grid">${(H.logoIcons||[]).map(([slug,name,v])=>`<img src="https://cdn.jsdelivr.net/npm/simple-icons@${v||13}/icons/${slug}.svg" alt="${esc(name)}" title="${esc(name)}" loading="lazy" width="44" height="44">`).join('')}</div>
       <div class="sk">${(H.skills||[]).map((s,k)=>`<div><b>${esc(s.title)}</b><span>${String(k+1).padStart(2,'0')}</span><p>${esc(s.text)}</p></div>`).join('')}</div>
     </section>
 
@@ -602,7 +619,8 @@ function route(){
   scrollTo(0,0);
 }
 
-setInterval(()=>{const li=[...document.querySelectorAll('.h3-right li:not(.d)')]; if(!li.length) return; const i=li.findIndex(x=>x.classList.contains('on')); li.forEach(x=>x.classList.remove('on')); li[(i+1)%li.length].classList.add('on');},2600);
+setInterval(()=>{const li=[...document.querySelectorAll('.h3-right li')]; if(!li.length||document.querySelector('.h3-right:hover')) return; const i=li.findIndex(x=>x.classList.contains('on')); li.forEach(x=>x.classList.remove('on')); li[(i+1)%li.length].classList.add('on');},4200);
+document.addEventListener('mouseover',e=>{const li=e.target.closest('.h3-right li'); if(li&&!li.classList.contains('on')){document.querySelectorAll('.h3-right li').forEach(x=>x.classList.remove('on')); li.classList.add('on');}});
 document.addEventListener('click',e=>{
   const s=e.target.closest('[data-s]');
   if(s){ e.preventDefault(); const go=()=>{const t=document.getElementById(s.dataset.s); if(t) window.scrollTo({top:t.getBoundingClientRect().top+scrollY-70,behavior:'smooth'})};
