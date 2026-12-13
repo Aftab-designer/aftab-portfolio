@@ -266,6 +266,9 @@ nav a.nav-cta:hover{color:var(--bg);opacity:.9}
 .how{margin-top:40px}
 .big-h{font-size:clamp(40px,7vw,84px);font-weight:700;letter-spacing:-.045em;line-height:1}
 .works,.about,.stack{margin-top:130px}
+.about .sk{margin-top:28px}
+.stack .logos-grid{margin-bottom:130px!important}
+.stack{border-bottom:1px solid var(--line)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
 .filters button{font:inherit;font-size:14px;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;transition:.2s}
 .filters button sup{font-size:10px;margin-left:2px;color:var(--faint)}
@@ -480,12 +483,13 @@ const pages = {
       <div class="cta-row ab-cta">${DATA.contact&&DATA.contact.whatsapp?`<a class="btn" href="https://wa.me/${esc(DATA.contact.whatsapp.replace(/\D/g,''))}" target="_blank" rel="noopener">Contact me <span aria-hidden="true">→</span></a>`:''}${DATA.linkedin?`<a class="btn btn-ghost" href="${esc(DATA.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>`:''}</div>
       <h3 class="jr-h">Journey</h3>
       <table class="jr-table"><tbody>${(H.journey||[]).map(j=>`<tr><td>${esc(j[0])}</td><td>${esc(j[1])}</td><td>${esc(j[2])}</td><td>${esc(j[3])}</td></tr>`).join('')}</tbody></table>
+      <h3 class="jr-h">Skills</h3>
+      <div class="sk">${(H.skills||[]).map((s,k)=>`<div><b>${esc(s.title)}</b><span>${String(k+1).padStart(2,'0')}</span><p>${esc(s.text)}</p></div>`).join('')}</div>
     </section>
 
     <section class="stack full" id="stack">
       <h2 class="big-h">Stack.</h2>
       <div class="logos-grid">${(H.logoIcons||[]).map(([slug,name,v])=>`<img src="https://cdn.jsdelivr.net/npm/simple-icons@${v||13}/icons/${slug}.svg" alt="${esc(name)}" title="${esc(name)}" loading="lazy" width="44" height="44">`).join('')}</div>
-      <div class="sk">${(H.skills||[]).map((s,k)=>`<div><b>${esc(s.title)}</b><span>${String(k+1).padStart(2,'0')}</span><p>${esc(s.text)}</p></div>`).join('')}</div>
     </section>
 
     <section class="quote wide"><blockquote>“${esc(H.quote||'')}”</blockquote><cite>Muhammad Aftab</cite></section>
