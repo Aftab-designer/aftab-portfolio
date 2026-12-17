@@ -8,16 +8,16 @@ const DATA = {
   contact: { email: "info.aftabdesigner@gmail.com", phone: "+966581265357", whatsapp: "+966581265357" },
   photo: "images/aftab.jpg",
   headline: "I design products, then I build them.",
-  headlineMuted: "Lead Product Designer & Builder, based in Riyadh.",
+  headlineMuted: "AI Product Engineer & Product Designer, based in Riyadh.",
   intro: "For 8+ years, I've designed the moments where people shop, pay and trade, from eCommerce checkouts in Riyadh to crypto exchanges in Dubai. I turn complex journeys into simple, high-converting experiences, backed by scalable design systems and AI-powered workflows.",
   home: {
     heroBlocks: [
-      { title: "Hi, I'm Aftab", text: "Lead Product Designer by trade, builder by habit. I ship eCommerce and fintech products from the first problem to working code." },
+      { title: "Hi, I'm Aftab", text: "AI Product Engineer and Product Designer. I design products, then I build them: apps, backends and AI features, from the first problem to working code." },
       { title: "I design and build products", text: "Mobile apps, web platforms and admin dashboards for eCommerce, fintech and trading, from real user needs to launch." },
-      { title: "Product design and front-end development", text: "Research, UX and visual design in Figma, then front-end code to ship it. I also build full products, like CRX, from the apps to the backend." }
+      { title: "Design, code and AI", text: "Research, UX and visual design in Figma, then the code to ship it. I built CRX end to end, including its LLM features and an AI agent with tool calling." }
     ],
     journey: [
-      ["Product Designer & Builder", "CRX", "Riyadh, Saudi Arabia", "2026–Now"],
+      ["AI Product Engineer", "CRX", "Riyadh, Saudi Arabia", "2026–Now"],
       ["Lead Product Designer / Head of Design", "Jazi", "Riyadh, Saudi Arabia", "2025–Now"],
       ["Lead Product Designer", "TinyTrader", "Kuala Lumpur, Malaysia", "2024–25"],
       ["Product Designer", "CoinW", "Dubai, UAE", "2023–24"],
@@ -30,7 +30,7 @@ const DATA = {
       ["github","GitHub"],["gitlab","GitLab"],["storybook","Storybook"],["vercel","Vercel"],["framer","Framer"],["webflow","Webflow"],
       ["shopify","Shopify"],["supabase","Supabase"],["cloudflare","Cloudflare"],["hotjar","Hotjar"],["googleanalytics","Google Analytics"],["adobephotoshop","Photoshop"],
       ["tableau","Tableau"],["zapier","Zapier"],["googletagmanager","Google Tag Manager"],["mailchimp","Mailchimp"],["intercom","Intercom"],["xcode","Xcode"]],
-    titles: ["Lead Product Designer", "Product Designer & Builder", "eCommerce UX Designer", "Fintech Product Designer", "Design Systems Lead"],
+    titles: ["AI Product Engineer", "Product Designer", "Lead Product Designer", "Fintech Product Designer", "Design Systems Lead"],
     intro3: [
       { title: "Hi, I'm Aftab", text: "Lead Product Designer based in Riyadh, with 8+ years across eCommerce, fintech and trading." },
       { title: "I design and build products", text: "From research and UX strategy to Figma, design systems and, when needed, shipped code." },
@@ -38,14 +38,14 @@ const DATA = {
     ],
     logos: ["Jazi", "CRX", "TinyTrader", "CoinW", "Ajencia", "Dinosoftlabs"],
     statement: "I design from real user and business problems, not guesswork. These are the kinds of things I design and ship:",
-    chips: ["Checkout flow", "Design system", "Trading dashboard", "Admin dashboard", "Product page", "KYC onboarding", "Order tracking", "Arabic RTL", "Virtual cards", "Returns flow"],
+    chips: ["Checkout flow", "Design system", "Trading dashboard", "Admin dashboard", "Product page", "KYC onboarding", "Order tracking", "Arabic RTL", "Virtual cards", "AI agent", "Returns flow"],
     cats: {
       jazi: ["eCommerce", "Mobile app", "Design system"], crx: ["Fintech", "Mobile app", "Website"], wayment: ["Fintech", "Mobile app", "Design system"],
       freshly: ["eCommerce", "Mobile app"], "teds-health": ["Website", "SaaS"], billdr: ["Mobile app", "Design system", "SaaS"],
       foodies: ["eCommerce", "Mobile app"], "foodies-restaurant": ["Mobile app"], godeliver: ["Mobile app"], tankhaw: ["Mobile app"],
       iventions: ["Website"], kwala: ["SaaS"], glam: ["Website", "Mobile app", "Design system"], "fintech-ds": ["Fintech", "Mobile app", "Design system"], nx: ["Website", "SaaS", "Design system"]
     },
-    bio: "I'm Muhammad Aftab, a Lead Product Designer based in Riyadh. For 8+ years I've designed the moments where people shop, pay and trade, for users in Saudi Arabia, the UAE, Malaysia, the UK and Pakistan. I like owning a product end to end, and I build what I design: CRX, an AI trading platform, is a product I designed and built myself, frontend, backend and apps.",
+    bio: "I'm Muhammad Aftab, an AI Product Engineer and Product Designer based in Riyadh. For 8+ years I've designed the moments where people shop, pay and trade, for users in Saudi Arabia, the UAE, Malaysia, the UK and Pakistan. I like owning a product end to end, and I build what I design: CRX, an AI-powered trading platform, is a product I designed and built myself, including its LLM features, an AI agent with tool calling, the backend and the iOS and Android apps.",
     quote: "Good design is invisible: users simply get things done, and the business sees the results.",
     tools: ["Figma", "FigJam", "Framer", "Webflow", "Claude", "Cursor", "Maze", "Miro", "Google Analytics", "Hotjar", "Mixpanel", "Amplitude"],
     heroBold: ["DESIGN", "BUILD"],
@@ -53,7 +53,7 @@ const DATA = {
     heroSub: "I design and build eCommerce apps, fintech platforms and design systems for products used by millions.",
     heroNote: "I make complex shopping and money journeys simple for users",
     domains: ["eCommerce", "Quick commerce", "Fintech", "Trading", "Crypto"],
-    open: "I'm open to full-time Senior / Lead Product Designer roles in eCommerce and fintech, in Riyadh or remote. I'm also available for selected freelance projects.",
+    open: "I'm open to full-time Product Designer, Lead Product Designer and AI Product Engineer roles in fintech, eCommerce and AI products, in Riyadh or remote. I'm also available for selected freelance projects.",
     ledAt: ["Jazi", "TinyTrader"], designedAt: ["CoinW"], previously: ["Dinosoftlabs"],
     reach: "1M+",
     years: "8",
@@ -72,8 +72,8 @@ const DATA = {
   },
 
   experience: [
-    { company:"CRX", tag:"AI crypto trading platform, crx.live", date:"Jan 2026 – Present", role:"Product Designer & Builder",
-      text:"Designed and built CRX end to end: product design, frontend, backend and launch. Designed and developed the iOS and Android app and the web platform, plus an admin dashboard with an internal admin wallet for plan payments and partner payouts." },
+    { company:"CRX", tag:"AI crypto trading platform, crx.live", date:"Jan 2026 – Present", role:"AI Product Engineer",
+      text:"Designed and built CRX end to end: product design, frontend, backend and launch. Integrated LLM APIs to analyse live markets, built an AI agent with tool calling that acts through exchange APIs within each user's risk limits, and a rule-based scoring engine. Designed and developed the iOS and Android app and the web platform, plus an admin dashboard with an internal admin wallet for plan payments and partner payouts." },
     { company:"Jazi", tag:"Fashion eCommerce, 1M users, Saudi Arabia", date:"Feb 2025 – Present", role:"Lead Product Designer / Head of Design",
       text:"Own end-to-end product design for Jazi's eCommerce mobile app, from discovery to launch. Set the UX strategy and lead the design system, redesigned product discovery, cart, checkout and vendor journeys for conversion, and introduced AI-powered workflows for research, ideation and prototyping." },
     { company:"TinyTrader", tag:"Trading app, Kuala Lumpur", date:"Aug 2024 – Feb 2025", role:"Lead Product Designer",
@@ -153,18 +153,23 @@ const DATA = {
         { heading:"Every flow, in one place", text:["Each part of the app lives on its own Figma page and is versioned as it evolves: product listing, product page, cart, checkout, orders and returns, multiple shipments and profile. The whole team works in the same file, so reviews, feedback and handoff happen where the design lives."],
           images:[ {src:"images/jazi/flows-pdp.webp", caption:"Product page flow with filters and edge cases"}, {src:"images/jazi/flows-checkout.webp", caption:"Checkout flow, version by version"}, {src:"images/jazi/teamwork.webp", caption:"The team working together on orders, returns and multiple shipments"} ] }
       ]},
-    { slug:"crx", dark:true, badge:"Coming soon", eyebrow:"CRX · Trading automation · Web, iOS and Android", date:"",
-      title:"CRX: market automation software I designed and built end to end",
+    { slug:"crx", dark:true, badge:"Coming soon", eyebrow:"CRX · AI trading automation · Web, iOS and Android", date:"",
+      title:"CRX: AI-powered market automation I designed and built end to end",
       color:"linear-gradient(135deg,#1b2433,#07090d)", mark:"CRX",
       cover:"crx-cover.webp",
       thumb:"crx-cover.webp",
       live:"https://crx.live/", liveLabel:"Visit crx.live",
-      summary:"CRX (Capital Return X) is subscription software that reads live crypto and FX markets, scores setups and can manage trades inside each user's own risk limits. I designed and built the whole product myself: the landing page, web dashboard, iPhone and Android apps, admin dashboard and the backend.",
+      summary:"CRX (Capital Return X) is subscription software that reads live crypto and FX markets, scores setups and can manage trades inside each user's own risk limits. I designed and built the whole product myself as an AI Product Engineer: the LLM features and AI agent, the landing page, web dashboard, iPhone and Android apps, admin dashboard and the backend.",
       stats:[ {value:"30s", label:"market scan interval across crypto, FX, gold and silver"}, {value:"3", label:"crypto exchanges connected: OKX, Binance and Bybit"}, {value:"1", label:"person behind design, frontend and backend"} ],
-      meta:[ ["Role","End-to-end Product Designer & Builder"], ["Scope","Product strategy, UX, UI, landing page, web dashboard, mobile apps, admin dashboard, frontend and backend"], ["Platform","Web, iOS and Android"], ["Status","Live at crx.live"] ],
+      meta:[ ["Role","AI Product Engineer (design and build)"], ["Scope","Product strategy, UX, UI, LLM integration, AI agent, web dashboard, mobile apps, admin dashboard, frontend and backend"], ["Platform","Web, iOS and Android"], ["Status","Live at crx.live"] ],
       sections:[
         { heading:"Overview", text:["CRX helps traders automate their own accounts without giving up control. Users connect their exchange or MT5 broker account with trade-only keys, set their risk rules, and CRX scans the markets and manages entries and exits for them. Funds always stay in the user's own account: there are no deposits and no CRX wallet for users."] },
         { heading:"What I built", text:["I took CRX from idea to a live product on my own: the brand and landing page, the web dashboard, the iPhone and Android apps, an admin dashboard with an internal wallet for the CRX team, and the backend that runs the scanning, trade management and alerts."] },
+        { heading:"AI inside CRX", points:[
+            {title:"LLM features", text:"LLM APIs analyse live crypto and FX markets and explain each trade setup in plain language."},
+            {title:"AI agent with tool calling", text:"An agent plans the next steps and runs actions through exchange APIs, always inside each user's risk limits and consent."},
+            {title:"Scoring engine", text:"A rule-based engine reads the markets and ranks setups, so the AI works on top of clear, testable rules."},
+            {title:"Guardrails", text:"Trade-only keys, daily loss limits and a pause button keep the agent safe and the user in control."} ] },
         { heading:"Designing for trust", text:["Automated trading only works if people trust it. The product is built around clear control: trade-only API keys with withdrawals always off, explicit consent before any live order, risk settings for leverage, stop-loss, take-profit and daily loss limits, a pause button that stops new entries, and a full history of every trade with its score."] },
         { heading:"Full case study coming soon", text:["I'm preparing the full case study with the dashboard, mobile app and admin screens, the design decisions behind them and how the system works. In the meantime, you can explore the live product at crx.live."] }
       ]},
@@ -542,7 +547,7 @@ const DATA = {
   storyPage: {
     photo: "images/aftab.jpg",
     headline: "I design products, then I build them.",
-    subtitle: "Lead Product Designer & Builder, based in Riyadh.",
+    subtitle: "AI Product Engineer & Product Designer, based in Riyadh.",
     sections: [
       { heading: "Where it started",
         text: ["I studied Computer Science at National Textile University, but the part I kept coming back to was never the code on its own. It was the interface: why one screen feels effortless and another makes people give up. Before I had even graduated, I was designing real products used by real customers."] },
