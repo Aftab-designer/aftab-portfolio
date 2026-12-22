@@ -415,10 +415,27 @@ nav a.nav-cta:hover{color:var(--bg);opacity:.9}
 :root.is-case .cs-next{max-width:none}
 
 
-/* page background */
-:root body,:root.not-home body,:root:not(.not-home) body{background:#F2F3F4!important}
+/* white page, gray hero */
+:root body,:root.not-home body,:root:not(.not-home) body{background:#fff!important}
 :root:not(.not-home) body::before,:root:not(.not-home) body::after{display:none!important}
-#app>.stmt{margin-top:56px!important}
+.hero4{position:relative;z-index:0;display:flex!important;flex-direction:column;align-items:center;text-align:center!important;gap:0!important;padding:48px 0 88px!important;margin-top:-72px!important}
+.hero4::before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;transform:translateX(-50%);top:-600px;bottom:0;background:#F2F3F4}
+.hero4 .h3-ph{width:132px!important;aspect-ratio:1;margin:0;border-width:4px;box-shadow:0 14px 36px rgba(30,40,60,.16);animation:h4in .7s ease both}
+.hero4 .h2-kicker{margin-top:22px;background:#fff;animation:h4in .7s .08s ease both}
+.hero4 .h3-title{font-size:clamp(28px,7.4vw,76px);margin-top:18px;animation:h4in .7s .16s ease both}
+.hero4 .h2-rot,.hero4 .h2-track span{height:1.25em;line-height:1.25em}
+.hero4 .h2-track{animation-name:rot4}
+@keyframes rot4{0%,16%{transform:translateY(0)}20%,36%{transform:translateY(-1.25em)}40%,56%{transform:translateY(-2.5em)}60%,76%{transform:translateY(-3.75em)}80%,96%{transform:translateY(-5em)}100%{transform:translateY(-6.25em)}}
+.hero4 .h2-track span{white-space:nowrap;display:block}
+.hero4 .h3-right{display:grid!important;max-width:640px!important;margin:18px auto 0!important;gap:0!important;animation:h4in .7s .24s ease both}
+.hero4 .h3-right li{grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
+.hero4 .h3-right li.on{opacity:1;transform:none;pointer-events:auto}
+.hero4 .h3-right li b{color:var(--fg)!important;font-weight:600;font-size:clamp(17px,1.6vw,21px)}
+.hero4 .h3-right li p{max-height:none!important;opacity:1!important;margin-top:8px!important;color:var(--muted);font-size:clamp(15px,1.25vw,17px)}
+.hero4 .h3-cta{justify-content:center!important;margin-top:30px;animation:h4in .7s .32s ease both}
+@keyframes h4in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero4 *{animation:none!important}}
+#app>.stmt{margin-top:72px!important}
 </style>
 <script>document.documentElement.dataset.theme='light'</script>
 </head>
@@ -469,14 +486,12 @@ const pages = {
           <a class="wk-more" href="#/work/${w.slug}">Learn more <span aria-hidden="true">→</span></a>
         </div></article>`; };
     return `
-    <section class="hero3 full" id="top">
-      <div class="h3-left">
-        <div class="h2-kicker"><span class="dot"></span> Available for work</div>
-        <h1 class="h3-title"><span class="h2-rot" aria-label="${esc((H.titles||[]).join(', '))}"><span class="h2-track">${[...(H.titles||[]),(H.titles||[])[0]||''].map(t=>`<span>${esc(t)}</span>`).join('')}</span></span></h1>
-        <div class="h3-cta"><a class="btn btn-ghost h3-b1" href="#/" data-s="about">About me</a><a class="btn h3-b2" href="#/" data-s="works">See my work <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <div class="h3-mid">${DATA.photo?`<div class="h3-ph"><img src="${esc(DATA.photo)}" alt="${esc(DATA.fullName||DATA.name)}"></div>`:''}</div>
+    <section class="hero3 hero4 full" id="top">
+      ${DATA.photo?`<div class="h3-ph"><img src="${esc(DATA.photo)}" alt="${esc(DATA.fullName||DATA.name)}"></div>`:''}
+      <div class="h2-kicker"><span class="dot"></span> Available for work</div>
+      <h1 class="h3-title"><span class="h2-rot" aria-label="${esc((H.titles||[]).join(', '))}"><span class="h2-track">${[...(H.titles||[]),(H.titles||[])[0]||''].map(t=>`<span>${esc(t)}</span>`).join('')}</span></span></h1>
       <ul class="h3-right">${(H.heroBlocks||[]).map((b,k)=>`<li class="${k===0?'on':''}"><b>${esc(b.title)}</b><p>${esc(b.text)}</p></li>`).join('')}</ul>
+      <div class="h3-cta"><a class="btn btn-ghost h3-b1" href="#/" data-s="about">About me</a><a class="btn h3-b2" href="#/" data-s="works">See my work <span aria-hidden="true">↗</span></a></div>
     </section>
 
     <section class="stmt wide">
