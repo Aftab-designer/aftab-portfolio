@@ -401,6 +401,7 @@ nav a.nav-cta:hover{color:var(--bg);opacity:.9}
 .cases .c2 b{font-weight:700}
 .cases .c3{font-size:12px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase;margin-top:18px}
 @media(max-width:520px){.hero-sig{font-size:44px}.hx h1{font-size:28px}.say .l1 .co-pill{border-width:2px;box-shadow:0 3px 0 var(--fg)}h1{font-size:22px}main{padding-top:48px}.xp-top{flex-direction:column;gap:0}.meta{grid-template-columns:1fr 1fr}}
+.cs-proto{display:flex;justify-content:center;background:#dddeda;border-radius:24px;padding:28px 12px}.cs-proto iframe{width:390px;max-width:100%;height:844px;border:0;border-radius:38px;background:#f4f6f1;box-shadow:0 25px 80px #00000024}
 </style>
 <script>document.documentElement.dataset.theme='light'</script>
 </head>
@@ -558,7 +559,9 @@ const pages = {
   work: slug => {
     const i = DATA.work.findIndex(x=>x.slug===slug); if(i<0) return pages.home();
     const w = DATA.work[i], pub = DATA.work.filter(x=>!x.draft), next = pub[(pub.indexOf(w)+1)%pub.length] || pub[0];
-    const fig = im => `<figure class="cs-fig">${im.video
+    const fig = im => `<figure class="cs-fig">${im.iframe
+        ? `<div class="cs-proto"><iframe src="${esc(im.iframe)}" title="${esc(im.caption||'Interactive prototype')}" loading="lazy"></iframe></div>`
+        : im.video
         ? `<video src="${esc(im.video)}" autoplay muted loop playsinline preload="metadata" style="width:100%;height:auto;display:block" aria-label="${esc(im.caption||'')}"></video>`
         : im.src
         ? `<img src="${esc(im.src)}" alt="${esc(im.caption||'')}" loading="lazy" data-zoom>`

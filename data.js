@@ -43,7 +43,7 @@ const DATA = {
       jazi: ["eCommerce", "Mobile app", "Design system"], crx: ["Fintech", "Mobile app", "Website"], wayment: ["Fintech", "Mobile app", "Design system"],
       freshly: ["eCommerce", "Mobile app"], "teds-health": ["Website", "SaaS"], billdr: ["Mobile app", "Design system", "SaaS"],
       foodies: ["eCommerce", "Mobile app"], "foodies-restaurant": ["Mobile app"], godeliver: ["Mobile app"], tankhaw: ["Mobile app"],
-      iventions: ["Website"], kwala: ["SaaS"], glam: ["Website", "Mobile app", "Design system"], "fintech-ds": ["Fintech", "Mobile app", "Design system"], nx: ["Website", "SaaS", "Design system"]
+      iventions: ["Website"], kwala: ["SaaS"], glam: ["Website", "Mobile app", "Design system"], "fintech-ds": ["Fintech", "Mobile app", "Design system"], velto: ["Fintech", "Mobile app"], nx: ["Website", "SaaS", "Design system"]
     },
     bio: "I'm Muhammad Aftab, a Lead Product Designer based in Riyadh. For 8+ years I've designed the moments where people shop, pay and trade, for users in Saudi Arabia, the UAE, Malaysia, the UK and Pakistan. I like owning a product end to end, and I build what I design: CRX, an AI-powered trading platform, is a product I designed and built myself, including its LLM features, an AI agent with tool calling, the backend and the iOS and Android apps.",
     quote: "Good design is invisible: users simply get things done, and the business sees the results.",
@@ -246,6 +246,34 @@ const DATA = {
             {title:"Consistency", text:"Improved consistency across web, iOS and Android."},
             {title:"Shared language", text:"Created a shared language between design and engineering."},
             {title:"Easy adaptation", text:"Made theme and platform adaptation faster through tokens and variables."} ] }
+      ]},
+    { slug:"velto", eyebrow:"Velto · Fintech · Mobile banking concept · New Minds", date:"",
+      title:"Velto: a calm mobile banking app with clear transfers and card controls",
+      color:"linear-gradient(135deg,#d5fc65,#e2eacf)", mark:"Velto",
+      cover:"images/velto/cover.webp", thumb:"images/velto/cover.webp",
+      summary:"Velto is a mobile banking app concept I designed at New Minds. The goal was simple: make everyday money feel calm and clear. You always see the full cost of a transfer before you send it, savings goals sit apart from your spending money, and card controls can be undone at any time. It is built as a working, clickable prototype.",
+      live:"/velto/", liveLabel:"Open the interactive prototype",
+      stats:[ {value:"3", label:"step transfer: recipient, amount, review"},
+              {value:"14", label:"connected screens in one working prototype"},
+              {value:"4", label:"main areas: Home, Payments, Cards, Insights"} ],
+      meta:[ ["Role","Product Designer"], ["Studio","New Minds"], ["Scope","UX, UI, interaction design, clickable prototype"], ["Platform","iOS and Android (mobile web prototype)"] ],
+      sections:[
+        { heading:"Try it", text:["This is the real prototype, not a video. Tap through the transfer, freeze the card or move money into the Lisbon goal. All names, balances and rates are fictional, and no money moves."],
+          images:[ {iframe:"/velto/", caption:"Interactive prototype: tap anything"} ] },
+        { heading:"The problem", text:["Banking apps often hide the true cost of sending money, mix savings with spending, and make people nervous about controls they can't undo. Velto answers that with three rules: show the full total first, keep goals separate, and make every control reversible."] },
+        { heading:"International transfer", text:["Sending money takes three clear steps, with a progress bar at the top. The fee is shown inside the total, the recipient amount updates as you type, and a review screen shows everything once more before you send. The amount is checked against your balance, with a friendly error if it is too high."],
+          numbered:[ {title:"Choose the person", text:"Saved recipients with country, currency and the last digits of the account."},
+                     {title:"Enter the amount", text:"You pay, the fee, and what they receive, all visible while you type."},
+                     {title:"Review and send", text:"One last look, an arrival estimate, then a receipt."} ],
+          images:[ {src:"images/velto/transfer.webp", caption:"Recipient, amount, review and receipt"} ] },
+        { heading:"Card controls", text:["Freeze the card in one tap and unfreeze it just as fast. Online payments have their own switch, and a monthly limit shows what is used and what is left."],
+          images:[ {src:"images/velto/cards.webp", caption:"Freeze, online payments and monthly limit"} ] },
+        { heading:"Goals, insights and accounts", text:["A savings goal lives in its own pocket, separate from the money you can spend. Insights show where the month's money went, and each currency keeps its own balance, so nothing is mixed into a confusing total."],
+          images:[ {src:"images/velto/insights.webp", caption:"Spending insights, savings goal and multi-currency accounts"} ] },
+        { heading:"Design details", points:[
+            {title:"Calm visual language", text:"Soft green paper, deep green ink and one bright lime accent for the main action."},
+            {title:"Accessible by default", text:"44px tap targets, visible focus rings and support for reduced motion."},
+            {title:"Honest copy", text:"Short, plain sentences that explain fees, estimates and what each action will do."} ] }
       ]},
     { slug:"nx", dark:true, eyebrow:"Nx · Developer tools · Brand and product UI", date:"",
       title:"Nx: product UI kit, brand system and website for a developer platform",
